@@ -1,4 +1,4 @@
-This page takes a Composer-based Drupal project to its first deploy. It takes about an hour, most of it spent in the hosting panel.
+This page takes a Composer-based Drupal project to its first deploy. Most of the work is a one-time setup in the hosting panel.
 
 ## What you need
 
